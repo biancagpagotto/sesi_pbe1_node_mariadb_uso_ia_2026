@@ -59,7 +59,7 @@ exports.cadastrar = (req, res) => {
 };
 
 // Atualizar registro
-exports.atualizar = (req, res) => {
+exports.alterar = (req, res) => {
     const id = req.params.id;
 
     const {

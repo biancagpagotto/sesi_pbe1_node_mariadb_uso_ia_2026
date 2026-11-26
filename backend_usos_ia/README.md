@@ -49,11 +49,11 @@ O projeto Registro de Uso de IA é uma API desenvolvida para cadastrar e consult
 
 ### Login
 
-![Login](docs/testes/login_uso_ia.png)
+![Login](docs/testes/login_usuario_uso_ia.png)
 
 ### Listagem de Usuários
 
-![Listar](docs/testes/listar1_uso_ia.png)
+![Listar](docs/testes/listar_uso_ia.png)
 
 ### Cadastro de Uso de IA
 
